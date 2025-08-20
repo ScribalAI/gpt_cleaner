@@ -1,0 +1,7 @@
+Lets Plan this global command Terminal package. I want to create a very powerfull script that is capable of fully cleannng my mac because I have been having this issue, my storage has been disapiring out of the blue and by that I mean for a moment it was 60GB and sometime its 1GB and worse 200MB, sometimes i restart my mac it recovers some but not all. Also I would like to scan my mac for any malware that may be sending my sensitive data anywhere because recently I have had a breach where my data from my mac was leaked and a sume it may have been a malware that took my passwords from my browsers. I would like to include AI Agents to help make this a powerfull gpt_cleaner package. also it should be able to clean terminals for faster dev server runing because also sometimes my next dev or any dev server during development take a very long time almost a 1+ to start. 
+
+for the AI model we will be using the new `gpt-5-mini` model by OpenAI, and I have confirmed this model is available. Aslo for this gpt_cleaner it should also feature extention command example when user can `gpt_cleaner --config` to configure the OPENAI_API_KEY etc and more `/` commands.
+
+once we are done and also done testing we will push to github and the npm registry for installation using the `npm, yarn, pnpm, and bun`.
+
+So lets start and save the Plan in ByteRover knowledgebase
